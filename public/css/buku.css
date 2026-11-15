@@ -1,0 +1,731 @@
+/* =================================
+   HALAMAN DATA BUKU
+================================= */
+
+.buku-page {
+    width: 100%;
+    color: #34443d;
+}
+
+/* Header halaman */
+
+.buku-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.buku-header h1 {
+    font-size: 25px;
+    color: #263d34;
+    margin: 0 0 7px;
+    font-weight: 700;
+}
+
+.buku-header p {
+    font-size: 13px;
+    color: #89938d;
+    margin: 0;
+}
+
+/* Tombol tambah buku */
+
+.btn-tambah-buku {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: #17634e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 17px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-tambah-buku:hover {
+    background: #104b3b;
+}
+
+/* Kontainer utama */
+
+.buku-container {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e9ece7;
+    border-radius: 9px;
+    padding: 17px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+    box-sizing: border-box;
+}
+
+/* =================================
+   PENCARIAN DAN FILTER
+================================= */
+
+.buku-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.buku-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.buku-filter input,
+.buku-filter select {
+    height: 36px;
+    border: 1px solid #e3e7e2;
+    border-radius: 5px;
+    padding: 0 12px;
+    font-size: 12px;
+    color: #46554d;
+    background: #ffffff;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.buku-filter input {
+    width: 260px;
+}
+
+.buku-filter select {
+    min-width: 150px;
+    cursor: pointer;
+}
+
+.buku-filter input:focus,
+.buku-filter select:focus {
+    border-color: #17634e;
+}
+
+.buku-filter input::placeholder {
+    color: #a0a8a2;
+}
+
+.jumlah-buku {
+    font-size: 11px;
+    color: #929b95;
+    white-space: nowrap;
+}
+
+/* =================================
+   TABEL DATA BUKU
+================================= */
+
+.tabel-buku-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-buku {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    text-align: left;
+    font-size: 12px;
+}
+
+.tabel-buku thead {
+    background: #f8f9f6;
+}
+
+.tabel-buku th {
+    padding: 13px 10px;
+    color: #78847c;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    border-top: 1px solid #edf0eb;
+    border-bottom: 1px solid #edf0eb;
+    white-space: nowrap;
+}
+
+.tabel-buku td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #edf0eb;
+    color: #58645c;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.tabel-buku tbody tr:hover {
+    background: #fbfcfa;
+}
+
+/* Kolom nomor */
+
+.tabel-buku th:first-child,
+.tabel-buku td:first-child {
+    width: 45px;
+    min-width: 45px;
+    text-align: center;
+}
+
+/* Kolom informasi buku */
+
+.tabel-buku th:nth-child(2) {
+    min-width: 190px;
+}
+
+.tabel-buku td:nth-child(2) {
+    min-width: 190px;
+}
+
+/* Kolom kategori */
+
+.tabel-buku th:nth-child(3),
+.tabel-buku td:nth-child(3) {
+    min-width: 105px;
+}
+
+/* Kolom penulis dan penerbit */
+
+.tabel-buku th:nth-child(4),
+.tabel-buku td:nth-child(4),
+.tabel-buku th:nth-child(5),
+.tabel-buku td:nth-child(5) {
+    min-width: 110px;
+}
+
+/* Kolom tahun dan stok */
+
+.tabel-buku th:nth-child(6),
+.tabel-buku td:nth-child(6) {
+    min-width: 65px;
+    text-align: center;
+}
+
+.tabel-buku th:nth-child(7),
+.tabel-buku td:nth-child(7) {
+    min-width: 60px;
+    text-align: center;
+}
+
+/* Kolom status */
+
+.tabel-buku th:nth-child(8),
+.tabel-buku td:nth-child(8) {
+    min-width: 85px;
+    text-align: center;
+}
+
+/* Kolom aksi */
+
+.tabel-buku th:last-child,
+.tabel-buku td:last-child {
+    min-width: 100px;
+    text-align: center;
+}
+
+/* =================================
+   INFORMASI BUKU
+================================= */
+
+.info-buku {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 175px;
+}
+
+.ikon-buku {
+    width: 34px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #edf4ef;
+    color: #17634e;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.info-buku strong {
+    display: block;
+    color: #34443b;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.info-buku small {
+    display: block;
+    font-size: 10px;
+    color: #9aa39c;
+}
+
+/* =================================
+   KATEGORI
+================================= */
+
+.kategori-buku {
+    display: inline-block;
+    background: #f2f1e8;
+    color: #77745e;
+    padding: 5px 9px;
+    border-radius: 12px;
+    font-size: 10px;
+}
+
+/* =================================
+   STATUS BUKU
+================================= */
+
+.status-buku {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.status-buku.tersedia {
+    background: #e8f3ee;
+    color: #287354;
+}
+
+.status-buku.habis {
+    background: #f9e9e6;
+    color: #b64e40;
+}
+
+/* =================================
+   TOMBOL AKSI BUKU
+================================= */
+
+.aksi-buku {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.aksi-buku button {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 3px;
+    transition: 0.2s ease;
+}
+
+/* Tombol detail */
+
+.btn-detail {
+    color: #4381b8;
+}
+
+.btn-detail:hover {
+    background: #eaf3fb;
+    color: #24669f;
+}
+
+/* Tombol edit */
+
+.btn-edit {
+    color: #b58a35;
+}
+
+.btn-edit:hover {
+    background: #fbf4e5;
+    color: #997020;
+}
+
+/* Tombol hapus */
+
+.btn-hapus {
+    color: #c45145;
+}
+
+.btn-hapus:hover {
+    background: #fbecea;
+    color: #a9362b;
+}
+
+.form-hapus-buku {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+}
+
+/* =================================
+   DATA KOSONG
+================================= */
+
+.data-kosong {
+    text-align: center !important;
+    padding: 45px 15px !important;
+}
+
+.data-kosong span {
+    font-size: 30px;
+    color: #a9b9ae;
+}
+
+.data-kosong p {
+    font-size: 13px;
+    font-weight: 600;
+    color: #59675e;
+    margin: 8px 0 4px;
+}
+
+.data-kosong small {
+    color: #9aa39c;
+    font-size: 11px;
+}
+
+/* =================================
+   FOOTER TABEL
+================================= */
+
+.buku-footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+    color: #929b95;
+    font-size: 11px;
+}
+
+/* =================================
+   NOTIFIKASI
+================================= */
+
+.alert-success,
+.alert-error {
+    padding: 11px 14px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.alert-success {
+    background: #e8f3ee;
+    color: #287354;
+    border: 1px solid #d5e9de;
+}
+
+.alert-error {
+    background: #f9e9e6;
+    color: #b64e40;
+    border: 1px solid #f1d5d0;
+}
+
+/* =================================
+   MODAL TAMBAH DAN EDIT BUKU
+================================= */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 42, 37, 0.45);
+    z-index: 99999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal-overlay.active {
+    display: flex !important;
+}
+
+.modal-buku {
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 9px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+    animation: modalMuncul 0.2s ease;
+}
+
+@keyframes modalMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header modal */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 22px;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.modal-header h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    color: #30443a;
+}
+
+.modal-header p {
+    margin: 0;
+    font-size: 11px;
+    color: #929b95;
+}
+
+.btn-tutup-modal {
+    background: transparent;
+    border: none;
+    color: #89938d;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.btn-tutup-modal:hover {
+    color: #c45145;
+}
+
+/* Form modal */
+
+#formBuku {
+    padding: 20px 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #536158;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 38px;
+    padding: 0 11px;
+    border: 1px solid #e0e5df;
+    border-radius: 5px;
+    outline: none;
+    font-size: 12px;
+    color: #46554d;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #17634e;
+    box-shadow: 0 0 0 2px rgba(23, 99, 78, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #a5ada7;
+}
+
+.form-group small {
+    color: #9aa39c;
+    font-size: 10px;
+}
+
+/* Form dua kolom */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* Footer modal */
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 9px;
+    margin-top: 8px;
+    padding-top: 15px;
+    border-top: 1px solid #edf0eb;
+}
+
+.btn-batal,
+.btn-simpan {
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-batal {
+    background: #ffffff;
+    color: #657168;
+    border: 1px solid #dfe5df;
+}
+
+.btn-batal:hover {
+    background: #f5f7f4;
+}
+
+.btn-simpan {
+    background: #17634e;
+    color: #ffffff;
+    border: 1px solid #17634e;
+}
+
+.btn-simpan:hover {
+    background: #104b3b;
+}
+
+/* =================================
+   MODAL DETAIL BUKU
+================================= */
+
+#modalDetailBuku .modal-buku {
+    max-width: 450px;
+}
+
+#modalDetailBuku .modal-header {
+    align-items: center;
+}
+
+.detail-buku-content {
+    padding: 15px 22px 22px;
+}
+
+.detail-buku-content p {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid #edf0eb;
+    font-size: 12px;
+}
+
+.detail-buku-content p:last-child {
+    border-bottom: none;
+}
+
+.detail-buku-content strong {
+    color: #89938d;
+    font-weight: 500;
+}
+
+.detail-buku-content span {
+    color: #34443d;
+    font-weight: 600;
+    text-align: right;
+    max-width: 65%;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 768px) {
+
+    .buku-header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .buku-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .buku-filter {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .buku-filter input,
+    .buku-filter select {
+        width: 100%;
+    }
+
+    .tabel-buku {
+        min-width: 950px;
+    }
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 550px) {
+
+    .modal-overlay {
+        padding: 12px;
+    }
+
+    .modal-buku {
+        max-height: 90vh;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-header {
+        padding: 17px;
+    }
+
+    #formBuku {
+        padding: 17px;
+    }
+
+    #modalDetailBuku .detail-buku-content {
+        padding: 15px 17px;
+    }
+
+    .detail-buku-content p {
+        gap: 10px;
+    }
+
+}
+.alert-info {
+    display: flex;
+    align-items: center;
+    padding: 11px 14px;
+    margin-bottom: 15px;
+    background: #fbe9e7;
+    color: #c0392b;
+    border: 1px solid #f3cfca;
+    border-radius: 5px;
+    font-size: 12px;
+}

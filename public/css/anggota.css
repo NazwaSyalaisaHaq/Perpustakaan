@@ -1,0 +1,655 @@
+/* =====================================
+   HALAMAN DATA ANGGOTA
+===================================== */
+
+.anggota-page {
+    width: 100%;
+    color: #34443d;
+}
+
+/* HEADER HALAMAN */
+
+.anggota-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.anggota-header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #263d34;
+    margin: 0 0 7px;
+}
+
+.anggota-header p {
+    font-size: 13px;
+    color: #89938d;
+    margin: 0;
+}
+
+/* TOMBOL TAMBAH */
+
+.btn-tambah-anggota {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: #17634e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 17px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-tambah-anggota:hover {
+    background: #104b3b;
+}
+
+/* =====================================
+   NOTIFIKASI
+===================================== */
+
+.anggota-page .alert-success,
+.anggota-page .alert-error {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.anggota-page .alert-success {
+    background: #e8f3ee;
+    border: 1px solid #cce5d8;
+    color: #287354;
+}
+
+.anggota-page .alert-error {
+    background: #fbe9e7;
+    border: 1px solid #f3cfca;
+    color: #c0392b;
+}
+
+/* =====================================
+   CONTAINER TABEL
+===================================== */
+
+.anggota-container {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e9ece7;
+    border-radius: 9px;
+    padding: 17px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+    box-sizing: border-box;
+}
+
+/* =====================================
+   PENCARIAN DAN FILTER
+===================================== */
+
+.anggota-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.anggota-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.anggota-filter input,
+.anggota-filter select {
+    height: 36px;
+    border: 1px solid #e3e7e2;
+    border-radius: 5px;
+    padding: 0 12px;
+    font-size: 12px;
+    color: #46554d;
+    background: #ffffff;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.anggota-filter input {
+    width: 280px;
+}
+
+.anggota-filter select {
+    min-width: 150px;
+    cursor: pointer;
+}
+
+.anggota-filter input:focus,
+.anggota-filter select:focus {
+    border-color: #17634e;
+}
+
+.anggota-filter input::placeholder {
+    color: #a0a8a2;
+}
+
+.jumlah-anggota {
+    font-size: 11px;
+    color: #929b95;
+    white-space: nowrap;
+}
+
+/* =====================================
+   TABEL ANGGOTA
+===================================== */
+
+.tabel-anggota-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-anggota {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 12px;
+}
+
+.tabel-anggota thead {
+    background: #f8f9f6;
+}
+
+.tabel-anggota th {
+    padding: 13px 10px;
+    color: #78847c;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    border-top: 1px solid #edf0eb;
+    border-bottom: 1px solid #edf0eb;
+    white-space: nowrap;
+}
+
+.tabel-anggota td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #edf0eb;
+    color: #58645c;
+    vertical-align: middle;
+}
+
+.tabel-anggota tbody tr:hover {
+    background: #fbfcfa;
+}
+
+/* NOMOR URUT */
+
+.tabel-anggota th:first-child,
+.tabel-anggota td:first-child {
+    width: 45px;
+    text-align: center;
+}
+
+/* INFORMASI ANGGOTA */
+
+.info-anggota {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 155px;
+}
+
+.ikon-anggota {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    background: #edf4ef;
+    color: #17634e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.info-anggota strong {
+    display: block;
+    color: #34443b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ALAMAT */
+
+.kolom-alamat {
+    max-width: 180px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* =====================================
+   STATUS ANGGOTA
+===================================== */
+
+.status-anggota {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.status-anggota.aktif {
+    background: #e8f3ee;
+    color: #287354;
+}
+
+.status-anggota.nonaktif {
+    background: #f9e9e6;
+    color: #b64e40;
+}
+
+/* =====================================
+   TOMBOL AKSI
+===================================== */
+
+.aksi-anggota {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.aksi-anggota button {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 3px;
+    transition: 0.2s ease;
+}
+
+.btn-detail-anggota {
+    color: #4381b8;
+}
+
+.btn-detail-anggota:hover {
+    background: #eaf3fb;
+    color: #24669f;
+}
+
+.btn-edit-anggota {
+    color: #b58a35;
+}
+
+.btn-edit-anggota:hover {
+    background: #fbf4e5;
+    color: #997020;
+}
+
+.btn-hapus-anggota {
+    color: #c45145;
+}
+
+.btn-hapus-anggota:hover {
+    background: #fbecea;
+    color: #a9362b;
+}
+
+.form-hapus-anggota {
+    display: inline-flex;
+    margin: 0;
+}
+
+/* =====================================
+   DATA KOSONG
+===================================== */
+
+.data-kosong-anggota {
+    text-align: center !important;
+    height: 165px;
+    padding: 35px 15px !important;
+}
+
+.data-kosong-anggota i {
+    font-size: 30px;
+    color: #a9b9ae;
+}
+
+.data-kosong-anggota p {
+    font-size: 13px;
+    font-weight: 600;
+    color: #59675e;
+    margin: 8px 0 4px;
+}
+
+.data-kosong-anggota small {
+    color: #9aa39c;
+    font-size: 11px;
+}
+
+/* =====================================
+   FOOTER TABEL
+===================================== */
+
+.anggota-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    margin-top: 15px;
+    border-top: 1px solid #edf0eb;
+    color: #929b95;
+    font-size: 11px;
+}
+
+/* =====================================
+   MODAL OVERLAY
+===================================== */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background: rgba(20, 35, 29, 0.55);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+/* =====================================
+   MODAL ANGGOTA
+===================================== */
+
+.modal-anggota {
+    position: relative;
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+    animation: modalMuncul 0.2s ease;
+}
+
+@keyframes modalMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADER MODAL */
+
+.modal-anggota .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 22px 15px;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.modal-anggota .modal-header h2 {
+    margin: 0 0 6px;
+    font-size: 19px;
+    color: #263d34;
+}
+
+.modal-anggota .modal-header p {
+    margin: 0;
+    font-size: 12px;
+    color: #89938d;
+}
+
+.btn-tutup-modal {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background: #f3f5f2;
+    color: #647168;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.btn-tutup-modal:hover {
+    background: #e8ede8;
+    color: #263d34;
+}
+
+/* FORM MODAL */
+
+#formAnggota {
+    padding: 20px 22px;
+}
+
+#formAnggota .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+#formAnggota .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+#formAnggota .form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #46554d;
+}
+
+#formAnggota .form-group input,
+#formAnggota .form-group select,
+#formAnggota textarea {
+    width: 100%;
+    min-height: 38px;
+    box-sizing: border-box;
+    padding: 9px 11px;
+    border: 1px solid #e0e5df;
+    border-radius: 5px;
+    outline: none;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    color: #46554d;
+}
+
+#formAnggota .form-group input:focus,
+#formAnggota .form-group select:focus,
+#formAnggota textarea:focus {
+    border-color: #17634e;
+    box-shadow: 0 0 0 2px rgba(23, 99, 78, 0.08);
+}
+
+#formAnggota textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+#formAnggota textarea::placeholder,
+#formAnggota .form-group input::placeholder {
+    color: #a5ada7;
+}
+
+#formAnggota .full-width {
+    grid-column: 1 / -1;
+}
+
+/* FOOTER MODAL */
+
+#formAnggota .modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px 0 0;
+    margin-top: 5px;
+    border-top: 1px solid #edf0eb;
+}
+
+#formAnggota .btn-batal,
+#formAnggota .btn-simpan {
+    padding: 10px 17px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#formAnggota .btn-batal {
+    border: 1px solid #dfe5df;
+    background: #ffffff;
+    color: #68746c;
+}
+
+#formAnggota .btn-batal:hover {
+    background: #f5f7f4;
+}
+
+#formAnggota .btn-simpan {
+    border: none;
+    background: #17634e;
+    color: #ffffff;
+}
+
+#formAnggota .btn-simpan:hover {
+    background: #104b3b;
+}
+
+/* =====================================
+   MODAL DETAIL
+===================================== */
+
+#modalDetailAnggota .modal-anggota {
+    max-width: 470px;
+}
+
+.detail-anggota-content {
+    padding: 15px 22px 22px;
+}
+
+.detail-anggota-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.detail-anggota-item:last-child {
+    border-bottom: none;
+}
+
+.detail-anggota-item span {
+    font-size: 12px;
+    color: #89938d;
+}
+
+.detail-anggota-item strong {
+    font-size: 12px;
+    font-weight: 600;
+    color: #34443d;
+    text-align: right;
+    max-width: 65%;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .anggota-header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .anggota-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .anggota-filter {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .anggota-filter input,
+    .anggota-filter select {
+        width: 100%;
+    }
+
+    .tabel-anggota {
+        min-width: 950px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .modal-overlay {
+        padding: 12px;
+    }
+
+    .modal-anggota {
+        max-height: 90vh;
+    }
+
+    #formAnggota {
+        padding: 17px;
+    }
+
+    .modal-anggota .modal-header {
+        padding: 17px;
+    }
+
+    #formAnggota .modal-footer {
+        padding-top: 15px;
+    }
+
+    #formAnggota .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .detail-anggota-content {
+        padding: 15px 17px;
+    }
+
+    .detail-anggota-item {
+        gap: 10px;
+    }
+}

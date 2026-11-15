@@ -1,0 +1,334 @@
+
+/* ==============================
+   LOGIN PERPUSTAKAAN NUSANTARA
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f7f2;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    color: #263b32;
+}
+
+/* Container utama */
+
+.login-container {
+    width: 100%;
+    max-width: 760px;
+    background-color: #ffffff;
+    padding: 55px 70px;
+    border: 1px solid #e8e5dc;
+    border-radius: 12px;
+}
+
+/* Identitas perpustakaan */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    background-color: #1b604d;
+    color: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.brand-info h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #263b32;
+}
+
+.brand-info span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #89928b;
+    margin-top: 5px;
+}
+
+/* Judul login */
+
+.login-content h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #25372e;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #858982;
+    margin-bottom: 30px;
+}
+
+/* Form login */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+    color: #526158;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e5e5df;
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+    color: #263b32;
+    background-color: #ffffff;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #1b604d;
+}
+
+.form-group input::placeholder {
+    color: #a4aaa4;
+}
+
+/* Opsi login */
+
+.form-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 5px 0 25px;
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    color: #626c65;
+}
+
+.remember input {
+    accent-color: #1b604d;
+}
+
+.forgot-password {
+    color: #1b604d;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Tombol login */
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background-color: #1b604d;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-button span {
+    margin-left: 7px;
+    font-size: 17px;
+}
+
+.login-button:hover {
+    background-color: #164c3d;
+}
+
+/* Informasi admin */
+
+.notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 22px;
+    padding: 15px;
+    border: 1px solid #e8e5dc;
+    border-radius: 7px;
+    color: #81877f;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.notice-icon {
+    color: #1b604d;
+    font-size: 17px;
+}
+
+/* Pesan kesalahan */
+
+.alert-error {
+    background-color: #fff0ee;
+    color: #b42318;
+    border: 1px solid #f3c7c2;
+    border-radius: 7px;
+    padding: 12px;
+    margin-bottom: 18px;
+    font-size: 12px;
+}
+
+/* Tampilan mobile */
+
+@media (max-width: 600px) {
+
+    .login-container {
+        padding: 35px 25px;
+    }
+
+    .login-content h1 {
+        font-size: 25px;
+    }
+
+    .form-options {
+        flex-wrap: wrap;
+    }
+
+}
+
+.form-options {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -8px;
+    margin-bottom: 20px;
+}
+
+.forgot-password {
+    text-decoration: none;
+    color: #2563eb;
+    font-size: 13px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   POPUP NOTIFIKASI BERHASIL
+===================================== */
+
+.toast-notification {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    width: 350px;
+    max-width: calc(100% - 40px);
+
+    padding: 16px;
+    background: #ffffff;
+
+    border: 1px solid #d5e9df;
+    border-left: 4px solid #197653;
+    border-radius: 10px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+
+    animation: toastSlideIn 0.4s ease;
+}
+
+.toast-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e5f5ec;
+    color: #197653;
+
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.toast-content {
+    flex: 1;
+}
+
+.toast-content strong {
+    display: block;
+    color: #17634d;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.toast-content p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.toast-close {
+    border: none;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 22px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.toast-close:hover {
+    color: #334155;
+}
+
+@keyframes toastSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

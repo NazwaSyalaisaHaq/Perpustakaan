@@ -1,0 +1,192 @@
+
+/* =====================================
+   PROFIL ADMINISTRATOR
+===================================== */
+
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.profile-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #263445;
+    margin: 0 0 6px;
+}
+
+.profile-header p {
+    font-size: 14px;
+    color: #7b8794;
+    margin: 0;
+}
+
+/* KARTU PROFIL */
+
+.profile-card {
+    background: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.profile-identity {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.profile-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #e8efff;
+    color: #315b9b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.profile-identity h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #263445;
+}
+
+.profile-identity p {
+    margin: 0;
+    color: #84909d;
+    font-size: 13px;
+}
+
+/* INFORMASI AKUN */
+
+.profile-information {
+    padding-top: 22px;
+}
+
+.profile-information h3,
+.password-heading h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #263445;
+    margin: 0 0 18px;
+}
+
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.profile-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #455468;
+}
+
+.profile-field > div {
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid #e8edf3;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #344054;
+}
+
+/* FORM PASSWORD */
+
+.password-card {
+    max-width: 100%;
+}
+
+.password-heading p {
+    margin: -10px 0 22px;
+    color: #84909d;
+    font-size: 13px;
+}
+
+.password-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #dce2e9;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    color: #344054;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.password-card input:focus {
+    border-color: #4778c7;
+    box-shadow: 0 0 0 3px rgba(71, 120, 199, 0.1);
+}
+
+.password-card input::placeholder {
+    color: #a0aab6;
+}
+
+.profile-submit {
+    border: none;
+    background: #315b9b;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.profile-submit:hover {
+    background: #254878;
+}
+
+/* PESAN VALIDASI */
+
+.field-error {
+    color: #dc3545;
+    font-size: 12px;
+}
+
+.alert {
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.alert-success {
+    background: #eaf7ee;
+    color: #237a43;
+    border: 1px solid #ccebd5;
+}
+
+.alert-error {
+    background: #fff0f0;
+    color: #c0392b;
+    border: 1px solid #f3cccc;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .profile-card {
+        padding: 18px;
+    }
+
+    .profile-header h2 {
+        font-size: 19px;
+    }
+
+    .profile-submit {
+        width: 100%;
+    }
+}
